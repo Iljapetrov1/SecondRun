@@ -120,6 +120,14 @@
       "frameworkUserControlConfig": "Usercontrols\\Isolator.usercontrol.json",
       "type": "object",
       "id": "tchmi:project#/definitions/Isolator"
+    },
+    "Engine": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Engine.usercontrol.json",
+      "id": "tchmi:project#/definitions/Engine",
+      "type": "object"
     }
   }
 }

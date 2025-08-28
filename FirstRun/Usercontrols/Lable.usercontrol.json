@@ -4,18 +4,18 @@
       "allowSymbolExpressionsInObject": false,
       "requiredOnCompile": false,
       "bindable": true,
-      "propertySetterName": "setLableNameL",
-      "propertyGetterName": "getLableNameL",
+      "propertySetterName": "setLableText",
+      "propertyGetterName": "getLableText",
       "refTo": "",
-      "name": "data-tchmi-lablenamel",
-      "displayName": "LableNameL",
+      "name": "data-tchmi-labletext",
+      "displayName": "LableText",
       "visible": true,
       "type": "tchmi:general#/definitions/String",
       "category": "",
       "description": "",
       "readOnly": false,
       "heritable": true,
-      "propertyName": "LableNameL"
+      "propertyName": "LableText"
     }
   ],
   "virtualRights": [],

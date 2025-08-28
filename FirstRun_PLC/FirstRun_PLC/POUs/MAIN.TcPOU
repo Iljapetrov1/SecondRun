@@ -13,7 +13,8 @@ VAR
 	tCycle: TON;
 	cycleTime2: TIME := T#1000MS;
 	imageIndex : UINT := 0;   // Index for StateImage
-	
+	stEngine : ST_Engine;
+	engine2: ST_Engine;
 	
 	state		: E_BatteryState;
 END_VAR

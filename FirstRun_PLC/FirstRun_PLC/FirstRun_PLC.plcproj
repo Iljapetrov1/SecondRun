@@ -18,6 +18,9 @@
     <LibraryReferences>{ceb358f8-5a41-4611-adea-f1e754e0a03c}</LibraryReferences>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="DUTs\ST_Engine.TcDUT">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="GVLs\E_BatteryState.TcDUT">
       <SubType>Code</SubType>
     </Compile>

@@ -5,7 +5,8 @@
 
 </div>
 
-<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">[
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">
+[
   {
     "event": "%s%ADS.PLC1.MAIN.state%/s%",
     "actions": [
@@ -102,8 +103,69 @@
         "asyncWait": true
       }
     ]
+  },
+  {
+    "event": "%ctrl%LableOnOff::ToggleState%/ctrl%",
+    "actions": [
+      {
+        "objectType": "Condition",
+        "active": true,
+        "parts": [
+          {
+            "if": [
+              {
+                "compare1": {
+                  "objectType": "Symbol",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "symbolExpression": "%ctrl%LableOnOff::ToggleState%/ctrl%"
+                },
+                "compare2": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "value": "Normal"
+                },
+                "compareOperator": "==",
+                "logic": null
+              }
+            ],
+            "then": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%Lable_3::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Visible"
+                },
+                "asyncWait": true
+              }
+            ]
+          },
+          {
+            "else": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%Lable_3::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Hidden"
+                },
+                "asyncWait": true
+              }
+            ]
+          }
+        ],
+        "asyncWait": true
+      }
+    ]
   }
-]</script>
-<div id="Lable_3" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControlHost" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-target-user-control="Usercontrols/Lable.usercontrol" data-tchmi-top="30" data-tchmi-top-unit="%" data-tchmi-name="4t34t3gwb" data-tchmi-right="0" data-tchmi-bottom="30" data-tchmi-bottom-unit="%">
+]
+</script>
+<div id="Lable_3" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControlHost" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-target-user-control="Usercontrols/Lable.usercontrol" data-tchmi-top="30" data-tchmi-top-unit="%" data-tchmi-name="4t34t3gwb" data-tchmi-right="0" data-tchmi-bottom="30" data-tchmi-bottom-unit="%" data-tchmi-lablename="rgerger" data-tchmi-labletext="%pp%LableText%/pp%">
+
+
 </div>
 </div>

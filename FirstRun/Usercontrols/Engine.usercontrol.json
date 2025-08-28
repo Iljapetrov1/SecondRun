@@ -1,0 +1,24 @@
+{
+  "parameters": [
+    {
+      "allowSymbolExpressionsInObject": false,
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setEngine_Parameters",
+      "propertyGetterName": "getEngine_Parameters",
+      "refTo": "",
+      "name": "data-tchmi-engine_parameters",
+      "displayName": "Engine_Parameters",
+      "visible": true,
+      "type": "tchmi:server#/definitions/ADS-PLC1.ST_Engine",
+      "category": "",
+      "description": "",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "Engine_Parameters"
+    }
+  ],
+  "virtualRights": [],
+  "$schema": "./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.3.212/runtimes/native1.12-tchmi/Schema/UserControlConfig.Schema.json",
+  "description": ""
+}

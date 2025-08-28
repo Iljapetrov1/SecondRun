@@ -901,6 +901,9 @@
     <Content Include="Images\BWB\ic_interlock_inactive.svg">
       <SubType>Content</SubType>
     </Content>
+    <Content Include="Images\BWB\ic_load.svg">
+      <SubType>Content</SubType>
+    </Content>
     <Content Include="Images\BWB\ic_local.svg">
       <SubType>Content</SubType>
     </Content>
@@ -1378,6 +1381,13 @@
     <Content Include="Usercontrols\Battery.usercontrol.json">
       <SubType>Content</SubType>
       <DependentUpon>Usercontrols\Battery.usercontrol</DependentUpon>
+    </Content>
+    <Content Include="Usercontrols\Engine.usercontrol">
+      <SubType>Content</SubType>
+    </Content>
+    <Content Include="Usercontrols\Engine.usercontrol.json">
+      <SubType>Content</SubType>
+      <DependentUpon>Usercontrols\Engine.usercontrol</DependentUpon>
     </Content>
     <Content Include="Usercontrols\Fuse.usercontrol">
       <SubType>Content</SubType>

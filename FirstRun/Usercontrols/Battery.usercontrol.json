@@ -1,5 +1,23 @@
 {
-  "parameters": [],
+  "parameters": [
+    {
+      "allowSymbolExpressionsInObject": false,
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setLableText",
+      "propertyGetterName": "getLableText",
+      "refTo": "",
+      "name": "data-tchmi-labletext",
+      "displayName": "LableText",
+      "visible": true,
+      "type": "tchmi:general#/definitions/String",
+      "category": "",
+      "description": "",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "LableText"
+    }
+  ],
   "virtualRights": [],
   "$schema": "./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.3.212/runtimes/native1.12-tchmi/Schema/UserControlConfig.Schema.json",
   "description": ""

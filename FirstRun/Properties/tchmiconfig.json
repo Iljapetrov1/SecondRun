@@ -74,6 +74,9 @@
       "url": "Usercontrols/Battery.usercontrol"
     },
     {
+      "url": "Usercontrols/Engine.usercontrol"
+    },
+    {
       "url": "Usercontrols/Fuse.usercontrol"
     },
     {
