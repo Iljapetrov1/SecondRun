@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "definitions": {
+    "PropertyChangeFlow": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\PropertyChangeFlow.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/PropertyChangeFlow"
+    },
+    "ProgressButton": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\ProgressButton.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/ProgressButton"
+    },
+    "AnimatedFlow": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\AnimatedFlow.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/AnimatedFlow"
+    },
+    "Battery": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Battery.usercontrol.json",
+      "id": "tchmi:project#/definitions/Battery",
+      "type": "object"
+    },
+    "Generator": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Generator.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Generator"
+    },
+    "MultiStateImageFlow": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\MultiStateImageFlow.usercontrol.json",
+      "id": "tchmi:project#/definitions/MultiStateImageFlow",
+      "type": "object"
+    },
+    "Battery2": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Battery2.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Battery2"
+    },
+    "Inverter": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Inverter.usercontrol.json",
+      "id": "tchmi:project#/definitions/Inverter",
+      "type": "object"
+    },
+    "Test": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Test.usercontrol.json",
+      "id": "tchmi:project#/definitions/Test",
+      "type": "object"
+    },
+    "MultiStateImageFlow_-_Copy": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\MultiStateImageFlow2.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MultiStateImageFlow_-_Copy"
+    },
+    "MultiStateImageFlow2_-_Copy": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\MultiStateImageFlow3.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/MultiStateImageFlow2_-_Copy"
+    },
+    "test3": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\test3.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/test3"
+    },
+    "Fuse": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Fuse.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Fuse"
+    },
+    "Lable": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Lable.usercontrol.json",
+      "id": "tchmi:project#/definitions/Lable",
+      "type": "object"
+    },
+    "Isolator": {
+      "frameworkControlNamespace": "TcHmi.Controls.Beckhoff",
+      "frameworkControlType": "TcHmi.Controls.System.TcHmiUserControl",
+      "frameworkInstanceOf": "TcHmi.Controls.System.TcHmiControl",
+      "frameworkUserControlConfig": "Usercontrols\\Isolator.usercontrol.json",
+      "type": "object",
+      "id": "tchmi:project#/definitions/Isolator"
+    }
+  }
+}

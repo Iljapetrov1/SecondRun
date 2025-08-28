@@ -1,0 +1,159 @@
+<div id="MultiStateImageFlow_1" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-creator-viewport-width="500" data-tchmi-creator-viewport-height="500" data-tchmi-right="0" data-tchmi-bottom="0">
+
+<div id="OutFlow_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiStateImage" data-tchmi-height="163" data-tchmi-height-unit="px" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-width="160" data-tchmi-width-unit="px" data-tchmi-fallback-image="Images/Batt_flows/Batt_flow1.svg" data-tchmi-zindex="0" data-tchmi-state="%pp%StateIndex%/pp%">
+<script data-tchmi-target-attribute="data-tchmi-state-list" type="application/json">
+[
+  {
+    "state": "%f%0%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow1.svg"
+  },
+  {
+    "state": "%f%1%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow2.svg"
+  },
+  {
+    "state": "%f%2%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow3.svg"
+  },
+  {
+    "state": "%f%3%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow4.svg"
+  },
+  {
+    "state": "%f%4%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow5.svg"
+  }
+]
+</script>
+
+
+</div>
+<div id="InFlow" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiStateImage" data-tchmi-height="163" data-tchmi-height-unit="px" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-width="160" data-tchmi-width-unit="px" data-tchmi-fallback-image="Images/Batt_flows/Batt_flow1.svg" data-tchmi-zindex="0" data-tchmi-state="%pp%StateIndex%/pp%">
+<script data-tchmi-target-attribute="data-tchmi-state-list" type="application/json">
+[
+  {
+    "state": "%f%0%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow1.svg"
+  },
+  {
+    "state": "%f%1%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow5.svg"
+  },
+  {
+    "state": "%f%2%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow4.svg"
+  },
+  {
+    "state": "%f%3%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow3.svg"
+  },
+  {
+    "state": "%f%4%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow2.svg"
+  }
+]
+</script>
+
+
+
+
+
+
+</div>
+<div id="TcHmiToggleSwitch_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiToggleSwitch" data-tchmi-height="26" data-tchmi-height-unit="px" data-tchmi-left="98" data-tchmi-left-unit="px" data-tchmi-text="InOut" data-tchmi-top="137" data-tchmi-top-unit="px" data-tchmi-width="50" data-tchmi-width-unit="px" data-tchmi-state-symbol="%pp%Direction%/pp%">
+
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">[
+  {
+    "event": "%ctrl%TcHmiToggleSwitch_1::ToggleState%/ctrl%",
+    "actions": [
+      {
+        "objectType": "Condition",
+        "active": true,
+        "parts": [
+          {
+            "if": [
+              {
+                "compare1": {
+                  "objectType": "Symbol",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "symbolExpression": "%ctrl%TcHmiToggleSwitch_1::ToggleState%/ctrl%"
+                },
+                "compare2": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "value": "Normal"
+                },
+                "compareOperator": "==",
+                "logic": null
+              }
+            ],
+            "then": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%InFlow::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Visible"
+                },
+                "asyncWait": true
+              },
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%OutFlow_1::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Hidden"
+                },
+                "asyncWait": true
+              }
+            ]
+          },
+          {
+            "else": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%OutFlow_1::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Visible"
+                },
+                "asyncWait": true
+              },
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%InFlow::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Hidden"
+                },
+                "asyncWait": true
+              }
+            ]
+          }
+        ],
+        "asyncWait": true
+      }
+    ]
+  }
+]</script>
+</div>
+<div id="TcHmiTextbox_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextbox" data-tchmi-height="24" data-tchmi-height-unit="px" data-tchmi-horizontal-scroll="Auto" data-tchmi-left="26" data-tchmi-left-unit="px" data-tchmi-reset-to-last-valid-value="True" data-tchmi-top="139" data-tchmi-top-unit="px" data-tchmi-vertical-scroll="Auto" data-tchmi-width="36" data-tchmi-width-unit="px" data-tchmi-text="%s%ADS.PLC1.MAIN.imageIndex%/s%">
+<script data-tchmi-target-attribute="data-tchmi-content-padding" type="application/json">
+{
+  "top": 3,
+  "right": 3,
+  "bottom": 3,
+  "left": 3
+}
+</script>
+
+</div>
+</div>

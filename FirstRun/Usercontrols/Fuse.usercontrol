@@ -1,0 +1,18 @@
+<div id="Fuse_1" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-creator-viewport-width="500" data-tchmi-creator-viewport-height="500" data-tchmi-right="0" data-tchmi-bottom="0">
+
+<div id="TcHmiStateImage_1" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiStateImage" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-right="0" data-tchmi-bottom="0" data-tchmi-fallback-image="Images/BWB/fuse_alarm.svg">
+
+<script data-tchmi-target-attribute="data-tchmi-state-list" type="application/json">
+[
+  {
+    "state": "1",
+    "stateIcon": "Images/BWB/fuse_alarm.svg"
+  },
+  {
+    "state": "2",
+    "stateIcon": "Images/BWB/90236_BatteryRoom2.svg"
+  }
+]
+</script>
+</div>
+</div>

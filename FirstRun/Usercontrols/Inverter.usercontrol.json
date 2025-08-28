@@ -1,0 +1,43 @@
+{
+  "parameters": [
+    {
+      "allowSymbolExpressionsInObject": false,
+      "defaultValue": 0,
+      "defaultValueInternal": 0,
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setImageState",
+      "propertyGetterName": "getImageState",
+      "refTo": "",
+      "name": "data-tchmi-imagestate",
+      "displayName": "ImageState",
+      "visible": true,
+      "type": "tchmi:server#/definitions/ADS-PLC1.E_BatteryState",
+      "category": "",
+      "description": "",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "ImageState"
+    },
+    {
+      "allowSymbolExpressionsInObject": false,
+      "requiredOnCompile": false,
+      "bindable": true,
+      "propertySetterName": "setLableNameI",
+      "propertyGetterName": "getLableNameI",
+      "refTo": "",
+      "name": "data-tchmi-lablenamei",
+      "displayName": "LableNameI",
+      "visible": true,
+      "type": "tchmi:general#/definitions/String",
+      "category": "",
+      "description": "",
+      "readOnly": false,
+      "heritable": true,
+      "propertyName": "LableNameI"
+    }
+  ],
+  "virtualRights": [],
+  "$schema": "./../../Packages/Beckhoff.TwinCAT.HMI.Framework.14.3.212/runtimes/native1.12-tchmi/Schema/UserControlConfig.Schema.json",
+  "description": ""
+}

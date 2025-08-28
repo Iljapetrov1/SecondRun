@@ -1,0 +1,144 @@
+<div id="MultiStateImageFlow_9" data-tchmi-type="TcHmi.Controls.System.TcHmiUserControl" data-tchmi-top="0" data-tchmi-left="0" data-tchmi-creator-viewport-width="500" data-tchmi-creator-viewport-height="500" data-tchmi-right="0" data-tchmi-bottom="0">
+
+<div id="OutFlow_3" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiStateImage" data-tchmi-height="163" data-tchmi-height-unit="px" data-tchmi-left="0" data-tchmi-left-unit="px" data-tchmi-top="0" data-tchmi-top-unit="px" data-tchmi-width="160" data-tchmi-width-unit="px" data-tchmi-fallback-image="Images/Batt_flows/Batt_flow1.svg" data-tchmi-zindex="0" data-tchmi-state="%pp%StateIndex%/pp%">
+<script data-tchmi-target-attribute="data-tchmi-state-list" type="application/json">
+[
+  {
+    "state": "%f%0%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow1.svg"
+  },
+  {
+    "state": "%f%1%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow2.svg"
+  },
+  {
+    "state": "%f%2%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow3.svg"
+  },
+  {
+    "state": "%f%3%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow4.svg"
+  },
+  {
+    "state": "%f%4%/f%",
+    "stateIcon": "Images/Batt_flows/Batt_flow5.svg"
+  }
+]
+</script>
+
+
+</div>
+<div id="TcHmiToggleSwitch_3" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiToggleSwitch" data-tchmi-height="26" data-tchmi-height-unit="px" data-tchmi-left="98" data-tchmi-left-unit="px" data-tchmi-text="InOut" data-tchmi-top="137" data-tchmi-top-unit="px" data-tchmi-width="50" data-tchmi-width-unit="px" data-tchmi-state-symbol="%pp%Direction%/pp%">
+
+<script data-tchmi-target-attribute="data-tchmi-trigger" type="application/json">[
+  {
+    "event": "%ctrl%TcHmiToggleSwitch_3::ToggleState%/ctrl%",
+    "actions": [
+      {
+        "objectType": "Condition",
+        "active": true,
+        "parts": [
+          {
+            "if": [
+              {
+                "compare1": {
+                  "objectType": "Symbol",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "symbolExpression": "%ctrl%TcHmiToggleSwitch_3::ToggleState%/ctrl%"
+                },
+                "compare2": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/ToggleState",
+                  "value": "Normal"
+                },
+                "compareOperator": "==",
+                "logic": null
+              }
+            ],
+            "then": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%InFlow_2::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Visible"
+                },
+                "asyncWait": true
+              },
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%OutFlow_3::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Hidden"
+                },
+                "asyncWait": true
+              }
+            ]
+          },
+          {
+            "else": [
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%OutFlow_3::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Visible"
+                },
+                "asyncWait": true
+              },
+              {
+                "objectType": "WriteToSymbol",
+                "active": true,
+                "symbolExpression": "%ctrl%InFlow_2::Visibility%/ctrl%",
+                "value": {
+                  "objectType": "StaticValue",
+                  "valueType": "tchmi:framework#/definitions/Visibility",
+                  "value": "Hidden"
+                },
+                "asyncWait": true
+              }
+            ]
+          }
+        ],
+        "asyncWait": true
+      }
+    ]
+  }
+]</script>
+</div>
+<div id="TcHmiTextbox_4" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiTextbox" data-tchmi-height="24" data-tchmi-height-unit="px" data-tchmi-horizontal-scroll="Auto" data-tchmi-left="26" data-tchmi-left-unit="px" data-tchmi-reset-to-last-valid-value="True" data-tchmi-top="139" data-tchmi-top-unit="px" data-tchmi-vertical-scroll="Auto" data-tchmi-width="36" data-tchmi-width-unit="px" data-tchmi-text="%s%ADS.PLC1.MAIN.imageIndex%/s%">
+<script data-tchmi-target-attribute="data-tchmi-content-padding" type="application/json">
+{
+  "top": 3,
+  "right": 3,
+  "bottom": 3,
+  "left": 3
+}
+</script>
+
+</div>
+<div id="TcHmiImage_10" data-tchmi-type="TcHmi.Controls.Beckhoff.TcHmiImage" data-tchmi-height="168" data-tchmi-height-unit="px" data-tchmi-left="10" data-tchmi-left-unit="px" data-tchmi-src="Images/AnimationsSVG/animated-dotted-line-delay.svg" data-tchmi-top="270" data-tchmi-top-unit="px" data-tchmi-width="480" data-tchmi-width-unit="px">
+    <svg width="440" height="120" viewBox="0 0 440 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated dotted line with a dot moving left to right and looping back with delay">
+        <!-- Dotted baseline -->
+        <line x1="20" y1="60" x2="420" y2="60"
+              stroke="#cbd5e1" stroke-width="6px" stroke-linecap="round"
+              stroke-dasharray="2 14" />
+        <!-- Moving dot -->
+        <circle r="9" cx="20" cy="60" fill="#0ea5e9">
+            <!-- Left -> right, then hard reset to start with a 1s delay before the first run -->
+            <animate attributeName="cx"
+                     from="20" to="420"
+                     dur="2s"
+                     begin="1s"
+                     repeatCount="indefinite" />
+        </circle>
+    </svg>
+</div>
+</div>
